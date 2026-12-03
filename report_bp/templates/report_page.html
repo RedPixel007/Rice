@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Работа с отчётами</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class = "user_name">{{ user_name }}</div>
+    <center>
+        <h1>{{ report["description"] }}</h1>
+        <br><br><br>
+        {% if session.keys()|length > 0 %}
+            {% for key in session.keys() %}
+                <div class="col-md-4">
+                    <p>
+                        <span>
+                            {{ session[key]['info'] }}
+                            <a href="{{ url_for('report_bp.report_view', report_id=key) }}" class = "btn">Обзор</a>
+                        </span>
+                    </p>
+                </div>
+            {% endfor %}
+        {% else %}
+            <h2>Отчёты ещё не были созданы</h2>
+        {% endif %}
+        <br><br><br>
+    </center>
+    <a href="{{ url_for('report_bp.report_main')  }}" class = "back_btn">Вернуться в меню отчётов</a>
+</body>
+</html>

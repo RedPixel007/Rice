@@ -1,3 +1,18 @@
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > center {
+    flex-grow: 1;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -25,7 +40,8 @@ tbody tr:hover {
 }
 
 .btn,
-.back_btn {
+.back_btn,
+.report_btn{
     display: inline-block;
     padding: 10px 20px;
     color: white;
@@ -42,6 +58,16 @@ tbody tr:hover {
 .back_btn {
     font-size: 18px;
     background-color: #002d64;
+    border-radius: 4px;
+    margin-top: auto;
+    align-self: center;
+    margin-bottom: 30px;
+}
+
+.report_btn{
+    font-size: 15px;
+    padding: 5px 10px;
+    background-color: #007bff;
     border-radius: 4px;
 }
 
@@ -78,4 +104,16 @@ h1 {
     border-width: 1px;
     padding: 5px
 
+}
+
+.report-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+
+.report-title {
+    font-size: 20px;
+    font-weight: bold;
 }
