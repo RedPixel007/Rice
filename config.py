@@ -19,7 +19,7 @@ with open(CONFIG_PATH/'query_data'/'query_result.json', 'r', encoding='utf-8') a
 with open(CONFIG_PATH / 'query_data' / 'query_access.json', 'r', encoding='utf-8') as file:
     QUERY_ACCESS = json.load(file)
 
-with open(CONFIG_PATH / 'cache_config.json', 'r', encoding='utf-8') as file:
+with open(CONFIG_PATH / 'ignore_config' / 'cache_config.json', 'r', encoding='utf-8') as file:
     CACHE_CONFIG = json.load(file)
 
 
