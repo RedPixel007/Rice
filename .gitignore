@@ -12,3 +12,4 @@ __pycache__/
 .env.*
 !.env.example
 data/db_config.json
+data/cache_config.json
