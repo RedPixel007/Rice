@@ -1,0 +1,7 @@
+{
+  "traffic":
+  {
+    "description": "Расход трафика категориями",
+    "sql": "report_traffic.sql"
+  }
+}
