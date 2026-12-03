@@ -28,7 +28,7 @@ app.register_blueprint(blueprint_report, url_prefix='/reports')
 
 
 
-with open('../data/db_config.json', 'r') as f:
+with open('../data/ignore_config/db_config.json', 'r') as f:
     app.config["db_config"] = json.load(f)
 with open('../data/access.json', 'r') as f:
     app.config["db_access"] = json.load(f)
