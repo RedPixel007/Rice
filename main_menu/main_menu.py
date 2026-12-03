@@ -7,6 +7,7 @@ from flask import Flask, render_template,session
 from query_bp.route import blueprint_query
 from auth_bp.route import blueprint_auth
 from business_bp.route import blueprint_plan
+from report_bp.route import blueprint_report
 from access import login_required
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -23,6 +24,7 @@ app.secret_key = os.environ["FLASK_SECRET_KEY"]
 app.register_blueprint(blueprint_query, url_prefix='/query')
 app.register_blueprint(blueprint_auth, url_prefix='/auth')
 app.register_blueprint(blueprint_plan, url_prefix='/plan')
+app.register_blueprint(blueprint_report, url_prefix='/reports')
 
 
 

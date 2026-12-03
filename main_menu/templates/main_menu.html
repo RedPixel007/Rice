@@ -22,6 +22,12 @@
             <a href="{{ url_for('plan_bp.tariff_page') }}" class = "btn">Работа с тарифами</a>
             <br><br>
         {% endif %}
+
+        {% if 'report_bp' in access %}
+            <a href="{{ url_for('report_bp.report_main') }}" class = "btn">Работа с отчётами</a>
+            <br><br>
+        {% endif %}
+
         <a href="{{ url_for('exit_func') }}" class = "back_btn">Выход из системы</a>
     </center>
 </body>

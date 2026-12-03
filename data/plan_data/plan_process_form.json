@@ -38,13 +38,11 @@
   "have_unlimit": {
     "name": "Безлимит",
     "title": "Есть безлимит?",
-    "type": "bool",
-    "value": "Нет"
+    "type": "bool"
   },
   "have_stepped_volume": {
     "name": "Выбор объёма",
     "title": "Есть выбор объёма?",
-    "type": "bool",
-    "value": "Нет"
+    "type": "bool"
   }
 }

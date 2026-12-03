@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from database.select import select_dict
-from query_bp.config import QUERY_CONFIG
+
 
 @dataclass
 class ResultInfo:

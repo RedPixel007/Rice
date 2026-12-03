@@ -1,8 +1,7 @@
-from flask import Flask, render_template, current_app, Blueprint, request, redirect, url_for, session
+from flask import render_template, Blueprint, request, redirect, url_for, session
 from database.sql_provider import SQLProvider
 from os import path
-from database.select import select_list, select_dict
-from query_bp.config import PLAN_QUERY, PLAN_RESULT, PLAN_FORM, PLAN_PROCESS
+from config import PLAN_QUERY, PLAN_RESULT, PLAN_FORM, PLAN_PROCESS, ACCESS
 from business_bp.model_route import model_route_sel, model_route_ins
 
 from access import login_required, group_required
@@ -20,7 +19,7 @@ basket_def = {
 @group_required
 def tariff_page():
     keys = list(PLAN_QUERY.keys())
-    return render_template('plan_main_menu.html',keys = keys, dict=PLAN_QUERY, user_name = session["user_group"])
+    return render_template('plan_main_menu.html',keys = keys, dict=PLAN_QUERY, user_name = session["user_group"], config = ACCESS)
 
 @blueprint_plan.route('/query', methods=['GET'])
 @login_required
@@ -117,6 +116,7 @@ def create_plan():
     if session["basket"]["have_stepped_volume"] == "Нет":
         session["basket"]["min_volume"] = session["basket"]["max_volume"]
         session["basket"]["step_volume"] = '0'
+
     for key in list(PLAN_PROCESS.keys()):
         params.append(session["basket"][key])
 

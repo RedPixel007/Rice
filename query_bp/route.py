@@ -1,9 +1,8 @@
-from flask import Flask, render_template, Blueprint, request,session
-from database.select import select_dict
+from flask import render_template, Blueprint, request,session
 from database.sql_provider import SQLProvider
 from os import path
 from query_bp.model_route import model_route
-from query_bp.config import QUERY_CONFIG,QUERY_FORM,QUERY_RESULT, keys_list
+from config import QUERY_CONFIG,QUERY_FORM,QUERY_RESULT,ACCESS, keys_list
 from access import login_required, group_required
 
 blueprint_query = Blueprint('query_bp', __name__, template_folder='templates')
@@ -14,7 +13,7 @@ provider = SQLProvider(path.join(path.dirname(__file__), 'sql'))
 @login_required
 @group_required
 def query_menu_handler():
-    return render_template('query_menu.html',group = session["user_group"], query_form = QUERY_FORM, config = QUERY_CONFIG, keys = keys_list, user_name = session['user_group'])
+    return render_template('query_menu.html',group = session["user_group"], query_form = QUERY_FORM, config = ACCESS, keys = keys_list, user_name = session['user_group'])
 
 
 @blueprint_query.route('/execute', methods=['GET'])

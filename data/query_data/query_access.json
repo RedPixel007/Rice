@@ -1,0 +1,6 @@
+{
+  "client": ["admin","worker"],
+  "history": "admin",
+  "sub-cl": "admin",
+  "c_repl_time": "worker"
+}

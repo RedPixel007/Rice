@@ -3,28 +3,24 @@
     "name": "Все тарифные планы",
     "Title": "Все тарифы",
     "sql": "all_tariffs.sql",
-    "need_form": "False",
-    "group": ["admin","marketolog"]
+    "need_form": "False"
   },
   "usage_tariffs": {
     "name": "Использование тарифов",
     "Title": "Используемые тарифы",
     "sql": "usage_tariffs.sql",
-    "need_form": "False",
-    "group": ["admin","marketolog"]
+    "need_form": "False"
   },
   "segment_plans": {
     "name": "Планы по сегменту",
     "Title": "Тарифы по сегменту",
     "sql": "segment_tariffs.sql",
-    "need_form": "True",
-    "group": ["admin","marketolog"]
+    "need_form": "True"
   },
   "new_plan": {
     "name": "Создать новый план",
     "Title": "Новый тариф",
     "sql_insert": "create_plan.sql",
-    "sql": "created_plan_info.sql",
-    "group": ["marketolog"]
+    "sql": "created_plan_info.sql"
   }
 }

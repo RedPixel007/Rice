@@ -1,23 +1,19 @@
 {
   "client": {
           "sql": "client.sql",
-          "title": "Клиент",
-          "group": ["admin","worker"]
+          "title": "Клиент"
   },
 
   "history": {
           "sql": "history.sql",
-          "title": "История звонков",
-          "group": "admin"
+          "title": "История звонков"
   },
   "sub-cl": {
           "sql": "sub-cl.sql",
-          "title": "Абоненты",
-          "group": "admin"
+          "title": "Абоненты"
   },
   "c_repl_time": {
           "sql": "c_repl_time.sql",
-          "title": "Пополнения",
-          "group": "worker"
+          "title": "Пополнения"
   }
 }

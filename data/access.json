@@ -1,5 +1,5 @@
 {
-  "admin": ["query_bp", "plan_bp"],
-  "worker": ["query_bp"],
-  "marketolog": ["plan_bp"]
+  "admin": ["query_bp", "plan_bp","report_bp"],
+  "worker": ["query_bp","report_bp"],
+  "marketolog": ["plan_bp","report_bp"]
 }

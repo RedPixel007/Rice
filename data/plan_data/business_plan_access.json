@@ -1,0 +1,6 @@
+{
+  "all_plans": ["admin","marketolog"],
+  "usage_tariffs": ["admin","marketolog"],
+  "segment_plans": ["admin","marketolog"],
+  "new_plan": "marketolog"
+}

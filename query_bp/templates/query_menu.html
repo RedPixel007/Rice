@@ -11,7 +11,7 @@
 <center>
     <h2>Меню запросов</h2>
         {% for key in keys %}
-            {% if group in config[key]["group"] %}
+            {% if group in config[key] %}
                 <a href="{{ url_for('query_bp.query_handler', query_id = key) }}" class = "btn"> {{ query_form[key]["query_name"] }} </a>
                 <br><br>
             {% endif %}
