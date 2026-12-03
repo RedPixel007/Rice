@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Создать отчёт</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class = "user_name">{{ user_name }}</div>
+    <center>
+        <h1>{{ report["description"] }}</h1>
+        <form action="" method="POST">
+            <div class="form-group">
+                <span>
+                    <p>Введите месяц и год
+                        <input
+                            type="int"
+                            name="parameters"
+                            id="month"
+                            placeholder="5"
+                        >
+                        <input
+                            type="int"
+                            name="parameters"
+                            id="year"
+                            placeholder="2026"
+                        >
+                    </p>
+                </span>
+                <br><br>
+                <input type="submit" class="button" value="Создать отчёт">
+            </div>
+        </form>
+    </center>
+    <a href="{{ url_for('report_bp.report_page', report_id = report_id) }}" class = "back_btn">Вернуться в меню отчётов</a>
+</body>
+</html>

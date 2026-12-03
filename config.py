@@ -49,6 +49,8 @@ with open(CONFIG_PATH/'report_config.json', 'r', encoding='utf-8') as file:
 
 with open(CONFIG_PATH/'report_access.json', 'r', encoding='utf-8') as file:
     REPORT_ACCESS = json.load(file)
+    with open(CONFIG_PATH / 'report_result.json', 'r', encoding='utf-8') as file:
+        REPORT_RESULT = json.load(file)
 
 
 

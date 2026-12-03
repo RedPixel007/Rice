@@ -1,7 +1,9 @@
 {
   "traffic":
   {
+    "table": "report_traffic",
     "description": "Расход трафика категориями",
-    "sql": "report_traffic.sql"
+    "sql": "traffic_report.sql",
+    "call_sql": "call_traffic_report.sql"
   }
 }

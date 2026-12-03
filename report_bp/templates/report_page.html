@@ -11,13 +11,13 @@
     <center>
         <h1>{{ report["description"] }}</h1>
         <br><br><br>
-        {% if session.keys()|length > 0 %}
-            {% for key in session.keys() %}
+        {% if session | length > 0 %}
+            {% for values in session %}
                 <div class="col-md-4">
                     <p>
                         <span>
-                            {{ session[key]['info'] }}
-                            <a href="{{ url_for('report_bp.report_view', report_id=key) }}" class = "btn">Обзор</a>
+                            Отчёт за {{ values[1] }}.{{ values[2] }}
+                            <a href="{{ url_for('report_bp.report_view', report_id=report_id, rh_id = values[0]) }}" class = "report_btn">Обзор</a>
                         </span>
                     </p>
                 </div>
@@ -25,6 +25,7 @@
         {% else %}
             <h2>Отчёты ещё не были созданы</h2>
         {% endif %}
+        <a href="{{ url_for('report_bp.report_create', report_id=report_id) }}" class = "btn">Создать отчёт</a>
         <br><br><br>
     </center>
     <a href="{{ url_for('report_bp.report_main')  }}" class = "back_btn">Вернуться в меню отчётов</a>
